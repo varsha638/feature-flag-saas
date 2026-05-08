@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Super Admin Panel</h1>
+    <p>Create and view organizations.</p>
+
+    <section class="card">
+      <h2>Login</h2>
+      <input id="email" placeholder="Email" value="superadmin@example.com" />
+      <input id="password" placeholder="Password" type="password" value="super123" />
+      <button onclick="login()">Login</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section class="card hidden" id="orgSection">
+      <h2>Create Organization</h2>
+      <input id="orgName" placeholder="Organization Name e.g. ABC College" />
+      <input id="orgSlug" placeholder="Organization Slug e.g. abc-college" />
+      <button onclick="createOrganization()">Create Organization</button>
+      <p id="orgMessage"></p>
+
+      <h2>Organizations</h2>
+      <button onclick="loadOrganizations()">Refresh List</button>
+      <div id="orgList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

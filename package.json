@@ -1,0 +1,22 @@
+{
+  "name": "multi-tenant-feature-flag-system",
+  "version": "1.0.0",
+  "description": "Small SaaS-like multi-tenant feature flag management system",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "jsonwebtoken": "latest",
+    "sqlite": "latest",
+    "sqlite3": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}

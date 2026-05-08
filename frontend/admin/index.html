@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organization Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Organization Admin</h1>
+    <p>Signup, login, and manage feature flags for your organization.</p>
+
+    <section class="card">
+      <h2>Signup</h2>
+      <input id="signupName" placeholder="Name" />
+      <input id="signupEmail" placeholder="Email" />
+      <input id="signupPassword" placeholder="Password" type="password" />
+      <input id="signupOrgSlug" placeholder="Organization Slug e.g. abc-college" />
+      <button onclick="signup()">Signup</button>
+      <p id="signupMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>Login</h2>
+      <input id="loginEmail" placeholder="Email" />
+      <input id="loginPassword" placeholder="Password" type="password" />
+      <button onclick="login()">Login</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section class="card hidden" id="flagSection">
+      <h2>Feature Flag Management</h2>
+      <p id="orgInfo"></p>
+
+      <input id="featureKey" placeholder="Feature Key e.g. dark_mode" />
+      <label>
+        <input id="isEnabled" type="checkbox" /> Enabled
+      </label>
+      <button onclick="createFlag()">Create Flag</button>
+      <p id="flagMessage"></p>
+
+      <h2>Your Feature Flags</h2>
+      <button onclick="loadFlags()">Refresh Flags</button>
+      <div id="flagList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
